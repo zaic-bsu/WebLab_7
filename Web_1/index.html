@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Проверка существования треугольника</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Существует ли треугольник?</h1>
+
+        <p>Введите длины сторон (действительные числа). Допускаются запятая или точка в дробной части.</p>
+
+        <form id="triangleForm" autocomplete="off">
+            <label>
+                x:
+                <input type="text" id="x" name="x" placeholder="Например: 3.5">
+            </label>
+
+            <label>
+                y:
+                <input type="text" id="y" name="y" placeholder="Например: 4">
+            </label>
+
+            <label>
+                z:
+                <input type="text" id="z" name="z" placeholder="Например: 5">
+            </label>
+
+            <div class="buttons">
+                <button type="submit">Проверить</button>
+                <button type="button" id="clearBtn">Очистить</button>
+            </div>
+        </form>
+
+        <div id="result" aria-live="polite" class="result"></div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

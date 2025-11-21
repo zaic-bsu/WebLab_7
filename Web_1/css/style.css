@@ -1,0 +1,105 @@
+/* css/style.css — классический, простой стиль */
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f7f7f7;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: #fff;
+    padding: 20px 26px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    width: 360px;
+    max-width: 92%;
+}
+
+h1 {
+    margin: 0 0 12px;
+    font-size: 20px;
+}
+
+label {
+    display: block;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+button {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button[type="submit"] {
+    background: #1976d2;
+    color: #fff;
+    flex: 1;
+}
+
+#clearBtn {
+    background: #e0e0e0;
+    color: #111;
+    width: 110px;
+}
+
+.result {
+    margin-top: 14px;
+    min-height: 36px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: #fbfbfb;
+    border: 1px solid transparent;
+}
+
+.result.ok {
+    color: #155724;
+    background: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.result.no {
+    color: #721c24;
+    background: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+.result.error {
+    color: #856404;
+    background: #fff3cd;
+    border-color: #ffeeba;
+}
+
+.foot {
+    margin-top: 12px;
+    text-align: center;
+    color: #666;
+    font-size: 12px;
+}
